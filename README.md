@@ -1,4 +1,5 @@
 
+
 # TensorPass AI Connect – Product Exploration
 
 ## Project Overview
@@ -17,11 +18,11 @@ The goal is to understand the product, its functionality, user experience, and p
 
 ## Areas of Exploration
 
-1. Product functionality
-2. User onboarding
-3. AI account connection
-4. Chat experience
-5. Troubleshooting and support
+- Product functionality
+- User onboarding
+- AI account connection
+- Chat experience
+- Troubleshooting and support
 
 ## Customer Support Scenarios
 
@@ -35,7 +36,7 @@ The following are scenarios I intend to investigate:
 ## Progress
 
 - [x] Created GitHub repository.
-- [x] Explored the public AI Connect repository.
+- [x] Starred the official AI Connect repository.
 - [ ] Explore the product demo.
 - [ ] Test available features.
 - [ ] Document observations.
